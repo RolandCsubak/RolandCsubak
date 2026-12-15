@@ -1,138 +1,50 @@
-
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:080e12,100:164d26&height=200&section=header&text=Roland%20Csubak&fontSize=45&fontColor=39FF14&animation=fadeIn&fontAlignY=35&desc=Cybersecurity%20%7C%20Infrastructure%20%7C%20Automation&descSize=15&descAlignY=55" width="100%" />
-
-![Location](https://img.shields.io/badge/Location-United_Kingdom-161b22?style=flat-square)
-![Focus](https://img.shields.io/badge/Focus-Cybersecurity-238636?style=flat-square)
-![Status](https://img.shields.io/badge/Status-Open_to_Opportunities-238636?style=flat-square)
+<img src="./assets/header.svg" alt="Roland Csubak — Cybersecurity, IT Infrastructure and Automation. UK-based, open to opportunities." width="100%">
 
 </div>
 
-## About Me
+I am a UK-based IT professional with a background in systems informatics, technical support and hardware troubleshooting. I build and test personal projects across cybersecurity, self-hosted infrastructure, application development and automation.
 
-I am a UK-based IT professional with a background in systems informatics, technical support, hardware troubleshooting and hands-on technology projects.
+**Career focus:** SOC Analyst / Blue Team and IT Support.
 
-My interests include cybersecurity, security monitoring, IT infrastructure, software development and automation.
+## Core competencies
 
-I enjoy building practical solutions, experimenting with new technologies and solving real-world technical problems.
+<img src="./assets/competencies.svg" alt="Cybersecurity: SIEM, security monitoring and Windows/Linux logs. Infrastructure: Linux, Docker, networking and virtual machines. Development: Python, JavaScript and SQL. Automation: APIs, system integration and AI-assisted workflows." width="100%">
 
-My current career focus is SOC operations, Blue Team security and IT infrastructure.
+## Featured projects
 
----
+<table>
+  <tr>
+    <td width="50%"><img src="./assets/cyber-lab.svg" alt="Cybersecurity Home Lab — SIEM and endpoint monitoring using Wazuh, Ubuntu, Windows and Kali Linux. Personal lab." width="100%"></td>
+    <td width="50%"><img src="./assets/avance.svg" alt="AVANCE — AI-assisted job discovery and matching using Python, AI APIs and CustomTkinter. In development." width="100%"></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="./assets/unraid.svg" alt="Unraid Infrastructure — self-hosted services and virtualisation using Unraid, Docker and networking. Personal lab." width="100%"></td>
+    <td width="50%"><img src="./assets/gridly.svg" alt="GRIDLY — desktop project management using React, Vite and Tauri. In development." width="100%"></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="./assets/rust-saint.svg" alt="The Rust Saint — choice-driven Android text RPG. In development." width="100%"></td>
+    <td width="50%"><img src="./assets/freqtrade.svg" alt="Freqtrade Research — experimental Python strategy testing and backtesting." width="100%"></td>
+  </tr>
+</table>
 
-## Cybersecurity & Blue Team
+Project documentation and demos will be added as they are prepared.
 
-- SIEM deployment and configuration
-- Windows and Linux log analysis
-- Security monitoring and alert investigation
-- Network analysis and security fundamentals
-- Vulnerability assessment in controlled lab environments
-- Virtualised cybersecurity home lab
+## Technology stack
 
-![Wazuh](https://img.shields.io/badge/Wazuh-161b22?style=for-the-badge)
-![Splunk](https://img.shields.io/badge/Splunk-161b22?style=for-the-badge&logo=splunk)
-![Sentinel](https://img.shields.io/badge/Microsoft_Sentinel-0078D4?style=for-the-badge)
-![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white)
+| Area | Tools and technologies explored |
+| --- | --- |
+| Security | Wazuh, Kali Linux, Windows and Linux logs; foundational Splunk and Microsoft Sentinel |
+| Infrastructure | Unraid, Docker, virtual machines, Linux, Windows, macOS, networking |
+| Development | Python, JavaScript, HTML/CSS, SQL, React, Vite, Tauri, Android Studio |
+| Automation | API integration, AI-assisted development, self-hosted services |
 
----
-
-## Technical Stack
-
-### Operating Systems & Infrastructure
-
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Windows](https://img.shields.io/badge/Windows-0078D4?style=for-the-badge)
-![macOS](https://img.shields.io/badge/macOS-000000?style=for-the-badge&logo=apple)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Unraid](https://img.shields.io/badge/Unraid-F15A2C?style=for-the-badge&logo=unraid&logoColor=white)
-
-### Development & Automation
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge)
-![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react)
-![Tauri](https://img.shields.io/badge/Tauri-161b22?style=for-the-badge&logo=tauri)
-![Android Studio](https://img.shields.io/badge/Android_Studio-3DDC84?style=for-the-badge&logo=androidstudio&logoColor=black)
-
----
-
-## Featured Projects
-
-### Cybersecurity Home Lab
-
-A virtualised security lab focused on SIEM deployment, endpoint monitoring, log analysis and practical security exercises.
-
-**Technologies:** Wazuh, Ubuntu, Windows, Kali Linux
-
-### AVANCE — AI Job Application Assistant
-
-A desktop application designed to automate job discovery, analyse job descriptions and match opportunities against candidate profiles using AI-assisted workflows.
-
-**Technologies:** Python, CustomTkinter, AI APIs, Automation
-
-**Status:** In development
-
-### Unraid — Home Server Infrastructure
-
-A self-hosted server environment running containerised services, virtual machines, media infrastructure and automated workflows.
-
-**Technologies:** Unraid, Docker, Linux, Networking, Virtualisation
-
-### GRIDLY — Project Management Application
-
-A desktop project management application designed to organise personal projects, tasks and development workflows.
-
-**Technologies:** React, Vite, Tauri
-
-**Status:** In development
-
-### Post-Apocalyptic Text RPG
-
-A choice-driven Android role-playing game featuring branching narratives, character progression, inventory management and multiple endings.
-
-**Technologies:** Android Studio, Game Logic, UI Design
-
-**Status:** In development
-
-### Algorithmic Trading Research
-
-An experimental project exploring automated trading strategies, backtesting and performance analysis.
-
-**Technologies:** Python, Freqtrade
-
-**Status:** Experimental
-
----
-
-## Education & Professional Development
+## Education & professional development
 
 - Systems Informatics Technician
 - Full Stack Web Development
-- Level 2 & Level 3 Cyber Security Studies
+- Level 2 and Level 3 Cyber Security studies
 - TryHackMe SOC Level 1 learning path
-- Continuous hands-on technical learning
 
----
-
-## Currently Focusing On
-
-- SOC Analyst and Blue Team skills
-- SIEM and security monitoring
-- Threat detection and incident investigation
-- Infrastructure and security automation
-- Software development and AI integration
-- Building and documenting practical technical projects
-
----
-
-<div align="center">
-
-**Build. Learn. Investigate. Improve.**
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:080e12,100:164d26&height=100&section=footer" width="100%" />
-
-</div>
+Personal projects combine hands-on experimentation, testing, documentation and AI-assisted development. My current learning priorities are threat detection, alert investigation and practical security monitoring.
