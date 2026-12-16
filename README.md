@@ -21,7 +21,13 @@ I am a UK-based IT professional with a background in systems informatics, techni
   </tr>
   <tr>
     <td width="50%"><img src="./assets/unraid.svg" alt="Unraid Infrastructure — self-hosted services and virtualisation using Unraid, Docker and networking. Personal lab." width="100%"></td>
-    <td width="50%"><img src="./assets/gridly.svg" alt="GRIDLY — desktop project management using React, Vite and Tauri. In development." width="100%"></td>
+    
+  <td width="50%">
+    <a href="https://github.com/RolandCsubak/GRIDLY">
+      <img src="./assets/gridly.svg" alt="GRIDLY — desktop project management application" width="100%">
+    </a>
+  </td>
+
   </tr>
   <tr>
     <td width="50%"><img src="./assets/rust-saint.svg" alt="The Rust Saint — choice-driven Android text RPG. In development." width="100%"></td>
