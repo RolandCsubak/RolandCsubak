@@ -34,7 +34,11 @@ I am a UK-based IT professional with a background in systems informatics, techni
 
   </tr>
   <tr>
-    <td width="50%"><img src="./assets/rust-saint.svg" alt="The Rust Saint — choice-driven Android text RPG. In development." width="100%"></td>
+    <td width="50%">
+      <a href="https://github.com/RolandCsubak/The-Rust-Saint">
+        <img src="./GitHub-Portfolio-v2.0/assets/rust-saint.svg" width="100%" alt="The Rust Saint">
+      </a>
+    </td>
     <td width="50%"><img src="./assets/freqtrade.svg" alt="Freqtrade Research — experimental Python strategy testing and backtesting." width="100%"></td>
   </tr>
 </table>
