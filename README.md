@@ -1,66 +1,67 @@
 <div align="center">
 
-<img src="./assets/header.svg" alt="Roland Csubak — Cybersecurity, IT Infrastructure and Automation. UK-based, open to opportunities." width="100%">
+<img src="./GitHub-Portfolio-v3.0/assets/hero.jpg" alt="Illustrated technology workbench: circuitry, development, local AI, networking, security and self-hosted infrastructure" width="100%">
 
 </div>
 
-I am a UK-based IT professional with a background in systems informatics, technical support and hardware troubleshooting. I build and test personal projects across cybersecurity, self-hosted infrastructure, application development and automation.
+## About me
+
+UK-based IT professional with a background in systems informatics, technical support and hardware troubleshooting. I build and document personal projects across self-hosted infrastructure, cybersecurity, software and AI-assisted automation.
 
 **Career focus:** SOC Analyst / Blue Team and IT Support.
 
-## Core competencies
+## Core skills
 
-<img src="./assets/competencies.svg" alt="Cybersecurity: SIEM, security monitoring and Windows/Linux logs. Infrastructure: Linux, Docker, networking and virtual machines. Development: Python, JavaScript and SQL. Automation: APIs, system integration and AI-assisted workflows." width="100%">
+<table>
+  <tr>
+    <td width="50%" valign="top"><img src="./GitHub-Portfolio-v3.0/assets/skills/security.png" width="420" alt="Cybersecurity & Blue Team — Wazuh, Splunk, Kali Linux, Burp Suite"></td>
+    <td width="50%" valign="top"><img src="./GitHub-Portfolio-v3.0/assets/skills/infrastructure.png" width="420" alt="IT Infrastructure — Unraid, Docker, Linux, Ubuntu"></td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top"><img src="./GitHub-Portfolio-v3.0/assets/skills/development.png" width="420" alt="Software Development — Python, JavaScript, React, Android Studio"></td>
+    <td width="50%" valign="top"><img src="./GitHub-Portfolio-v3.0/assets/skills/automation.png" width="420" alt="AI & Automation — Ollama, Gemini, Open WebUI, Home Assistant"></td>
+  </tr>
+</table>
 
 ## Featured projects
 
 <table>
   <tr>
-    <td width="50%"><img src="./assets/cyber-lab.svg" alt="Cybersecurity Home Lab — SIEM and endpoint monitoring using Wazuh, Ubuntu, Windows and Kali Linux. Personal lab." width="100%"></td>
-    <td width="50%">
-      <a href="https://github.com/RolandCsubak/AVANCE">
-        <img src="./GitHub-Portfolio-v2.0/assets/avance.svg" width="100%" alt="AVANCE">
-      </a>
-    </td>
+    <td width="50%" valign="top"><img src="./GitHub-Portfolio-v3.0/assets/projects/cyber-lab.png" width="420" alt="Cybersecurity HomeLab — DOCUMENTATION ON HOLD. SIEM & endpoint security lab. Wazuh · Linux · Windows."></td>
+    <td width="50%" valign="top"><a href="https://github.com/RolandCsubak/AVANCE"><img src="./GitHub-Portfolio-v3.0/assets/projects/avance.png" width="420" alt="AVANCE — IN DEVELOPMENT. AI-assisted job discovery and matching. Python · CustomTkinter · AI APIs."></a></td>
   </tr>
   <tr>
-    <td width="50%">
-      <a href="https://github.com/RolandCsubak/Unraid-Infrastructure">
-        <img src="./GitHub-Portfolio-v2.0/assets/unraid.svg" width="100%">
-      </a>
-    </td>
-    
-  <td width="50%">
-    <a href="https://github.com/RolandCsubak/GRIDLY">
-      <img src="./assets/gridly.svg" alt="GRIDLY — desktop project management application" width="100%">
-    </a>
-  </td>
-
+    <td width="50%" valign="top"><a href="https://github.com/RolandCsubak/Unraid-Infrastructure"><img src="./GitHub-Portfolio-v3.0/assets/projects/unraid.png" width="420" alt="Unraid Infrastructure — HOME INFRASTRUCTURE. Self-hosted services & virtualisation. Unraid · Docker · 16 TB array."></a></td>
+    <td width="50%" valign="top"><a href="https://github.com/RolandCsubak/GRIDLY"><img src="./GitHub-Portfolio-v3.0/assets/projects/gridly.png" width="420" alt="GRIDLY — IN DEVELOPMENT. Desktop project & task management. React · Vite · Tauri."></a></td>
   </tr>
   <tr>
-    <td width="50%">
-      <a href="https://github.com/RolandCsubak/The-Rust-Saint">
-        <img src="./GitHub-Portfolio-v2.0/assets/rust-saint.svg" width="100%" alt="The Rust Saint">
-      </a>
-    </td>
-    <td width="50%">
-      <a href="https://github.com/RolandCsubak/Freqtrade-Research">
-        <img src="./GitHub-Portfolio-v2.0/assets/freqtrade.svg" width="100%" alt="Freqtrade Research">
-      </a>
-    </td>
+    <td width="50%" valign="top"><a href="https://github.com/RolandCsubak/The-Rust-Saint"><img src="./GitHub-Portfolio-v3.0/assets/projects/rust-saint.png" width="420" alt="The Rust Saint — IN DEVELOPMENT. Choice-driven Android text RPG. Android Studio · Narrative systems."></a></td>
+    <td width="50%" valign="top"><a href="https://github.com/RolandCsubak/Freqtrade-Research"><img src="./GitHub-Portfolio-v3.0/assets/projects/freqtrade.png" width="420" alt="Freqtrade Research — EXPERIMENTAL. Strategy research & backtesting. Python · Freqtrade."></a></td>
   </tr>
 </table>
 
-Project documentation and demos will be added as they are prepared.
 
 ## Technology stack
 
-| Area | Tools and technologies explored |
-| --- | --- |
-| Security | Wazuh, Kali Linux, Windows and Linux logs; foundational Splunk and Microsoft Sentinel |
-| Infrastructure | Unraid, Docker, virtual machines, Linux, Windows, macOS, networking |
-| Development | Python, JavaScript, HTML/CSS, SQL, React, Vite, Tauri, Android Studio |
-| Automation | API integration, AI-assisted development, self-hosted services |
+Tools I have used or explored in personal projects and training. Splunk and Microsoft Sentinel are foundational skills.
+
+**Security & monitoring**
+
+![Wazuh](./GitHub-Portfolio-v3.0/assets/badges/wazuh.svg) ![Kali Linux](./GitHub-Portfolio-v3.0/assets/badges/kali-linux.svg) ![Splunk](./GitHub-Portfolio-v3.0/assets/badges/splunk.svg) ![Microsoft Sentinel](./GitHub-Portfolio-v3.0/assets/badges/microsoft-sentinel.svg) ![Burp Suite](./GitHub-Portfolio-v3.0/assets/badges/burp-suite.svg) ![Metasploit](./GitHub-Portfolio-v3.0/assets/badges/metasploit.svg)
+
+**Infrastructure**
+
+![Unraid](./GitHub-Portfolio-v3.0/assets/badges/unraid.svg) ![Docker](./GitHub-Portfolio-v3.0/assets/badges/docker.svg) ![Linux](./GitHub-Portfolio-v3.0/assets/badges/linux.svg) ![Ubuntu](./GitHub-Portfolio-v3.0/assets/badges/ubuntu.svg) ![Windows](./GitHub-Portfolio-v3.0/assets/badges/windows.svg) ![macOS](./GitHub-Portfolio-v3.0/assets/badges/macos.svg) ![ZFS](./GitHub-Portfolio-v3.0/assets/badges/zfs.svg)
+
+**Development**
+
+![Python](./GitHub-Portfolio-v3.0/assets/badges/python.svg) ![JavaScript](./GitHub-Portfolio-v3.0/assets/badges/javascript.svg) ![HTML5](./GitHub-Portfolio-v3.0/assets/badges/html5.svg) ![CSS3](./GitHub-Portfolio-v3.0/assets/badges/css3.svg) ![React](./GitHub-Portfolio-v3.0/assets/badges/react.svg)
+
+![Vite](./GitHub-Portfolio-v3.0/assets/badges/vite.svg) ![Tauri](./GitHub-Portfolio-v3.0/assets/badges/tauri.svg) ![SQL](./GitHub-Portfolio-v3.0/assets/badges/sql.svg) ![Android Studio](./GitHub-Portfolio-v3.0/assets/badges/android-studio.svg) ![WordPress](./GitHub-Portfolio-v3.0/assets/badges/wordpress.svg)
+
+**AI, automation & tools**
+
+![Ollama](./GitHub-Portfolio-v3.0/assets/badges/ollama.svg) ![Gemini](./GitHub-Portfolio-v3.0/assets/badges/gemini.svg) ![Open WebUI](./GitHub-Portfolio-v3.0/assets/badges/open-webui.svg) ![Home Assistant](./GitHub-Portfolio-v3.0/assets/badges/home-assistant.svg) ![REST APIs](./GitHub-Portfolio-v3.0/assets/badges/rest-apis.svg) ![Git](./GitHub-Portfolio-v3.0/assets/badges/git.svg) ![GitHub](./GitHub-Portfolio-v3.0/assets/badges/github.svg)
 
 ## Education & professional development
 
@@ -69,4 +70,3 @@ Project documentation and demos will be added as they are prepared.
 - Level 2 and Level 3 Cyber Security studies
 - TryHackMe SOC Level 1 learning path
 
-Personal projects combine hands-on experimentation, testing, documentation and AI-assisted development. My current learning priorities are threat detection, alert investigation and practical security monitoring.
