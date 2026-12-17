@@ -24,7 +24,11 @@ I am a UK-based IT professional with a background in systems informatics, techni
     </td>
   </tr>
   <tr>
-    <td width="50%"><img src="./assets/unraid.svg" alt="Unraid Infrastructure — self-hosted services and virtualisation using Unraid, Docker and networking. Personal lab." width="100%"></td>
+    <td width="50%">
+      <a href="https://github.com/RolandCsubak/Unraid-Infrastructure">
+        <img src="./GitHub-Portfolio-v2.0/assets/unraid.svg" width="100%">
+      </a>
+    </td>
     
   <td width="50%">
     <a href="https://github.com/RolandCsubak/GRIDLY">
