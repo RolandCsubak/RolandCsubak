@@ -65,8 +65,24 @@ Tools I have used or explored in personal projects and training. Splunk and Micr
 
 ## Education & professional development
 
-- Systems Informatics Technician
-- Full Stack Web Development
-- Level 2 and Level 3 Cyber Security studies
-- TryHackMe SOC Level 1 learning path
+<table>
+  <tr>
+    <td width="50%" valign="top"><img src="./GitHub-Portfolio-v3.0/assets/education/informatics.png" width="420" alt="Systems Informatics Technician — technical qualification"></td>
+    <td width="50%" valign="top"><img src="./GitHub-Portfolio-v3.0/assets/education/fullstack.png" width="420" alt="Full Stack Web Development — professional training"></td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top"><img src="./GitHub-Portfolio-v3.0/assets/education/cybersecurity.png" width="420" alt="Level 2 and Level 3 Cyber Security studies"></td>
+    <td width="50%" valign="top"><img src="./GitHub-Portfolio-v3.0/assets/education/tryhackme.png" width="420" alt="TryHackMe SOC Level 1 — practical learning path"></td>
+  </tr>
+</table>
 
+## GitHub statistics
+
+<table>
+  <tr>
+    <td width="50%" valign="top"><img src="./GitHub-Portfolio-v3.0/assets/statistics/overview.svg" width="420" alt="Public GitHub overview: repositories, stars, forks and followers"></td>
+    <td width="50%" valign="top"><img src="./GitHub-Portfolio-v3.0/assets/statistics/activity.svg" width="420" alt="Public GitHub contributions: searchable commits, pull requests, merged PRs and issues"></td>
+  </tr>
+</table>
+
+Public GitHub data. Commit counts reflect the GitHub search index, not the contribution calendar.
