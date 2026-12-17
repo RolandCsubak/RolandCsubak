@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="320" viewBox="0 0 840 320" role="img">
+<title>GitHub overview: Repositories 9, Stars received 0, Repository forks 0, Followers 0</title>
+<path d="M2 2H816L838 24V318H24L2 296Z" fill="#101c29" stroke="#35495a" stroke-width="2"/>
+<path d="M2 2H140M710 318H838" stroke="#5ccff2" stroke-width="5"/>
+<text x="30" y="53" font-family="Arial,sans-serif" font-size="37" font-weight="700" fill="#eef5f9">GitHub overview</text>
+<text x="31" y="88" font-family="Arial,sans-serif" font-size="22" fill="#afbdca">Public profile · Member since 2019</text>
+<rect x="30" y="108" width="383" height="88" rx="8" fill="#172738" stroke="#2b4254"/>
+<text x="48" y="142" font-family="Arial,sans-serif" font-size="23" fill="#b8c8d5">Repositories</text>
+<text x="48" y="180" font-family="Arial,sans-serif" font-size="38" font-weight="700" fill="#5ccff2">9</text>
+<rect x="426" y="108" width="383" height="88" rx="8" fill="#172738" stroke="#2b4254"/>
+<text x="444" y="142" font-family="Arial,sans-serif" font-size="23" fill="#b8c8d5">Stars received</text>
+<text x="444" y="180" font-family="Arial,sans-serif" font-size="38" font-weight="700" fill="#5ccff2">0</text>
+<rect x="30" y="207" width="383" height="88" rx="8" fill="#172738" stroke="#2b4254"/>
+<text x="48" y="241" font-family="Arial,sans-serif" font-size="23" fill="#b8c8d5">Repository forks</text>
+<text x="48" y="279" font-family="Arial,sans-serif" font-size="38" font-weight="700" fill="#5ccff2">0</text>
+<rect x="426" y="207" width="383" height="88" rx="8" fill="#172738" stroke="#2b4254"/>
+<text x="444" y="241" font-family="Arial,sans-serif" font-size="23" fill="#b8c8d5">Followers</text>
+<text x="444" y="279" font-family="Arial,sans-serif" font-size="38" font-weight="700" fill="#5ccff2">0</text>
+</svg>
