@@ -39,7 +39,11 @@ I am a UK-based IT professional with a background in systems informatics, techni
         <img src="./GitHub-Portfolio-v2.0/assets/rust-saint.svg" width="100%" alt="The Rust Saint">
       </a>
     </td>
-    <td width="50%"><img src="./assets/freqtrade.svg" alt="Freqtrade Research — experimental Python strategy testing and backtesting." width="100%"></td>
+    <td width="50%">
+      <a href="https://github.com/RolandCsubak/Freqtrade-Research">
+        <img src="./GitHub-Portfolio-v2.0/assets/freqtrade.svg" width="100%" alt="Freqtrade Research">
+      </a>
+    </td>
   </tr>
 </table>
 
