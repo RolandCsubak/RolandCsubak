@@ -17,7 +17,11 @@ I am a UK-based IT professional with a background in systems informatics, techni
 <table>
   <tr>
     <td width="50%"><img src="./assets/cyber-lab.svg" alt="Cybersecurity Home Lab — SIEM and endpoint monitoring using Wazuh, Ubuntu, Windows and Kali Linux. Personal lab." width="100%"></td>
-    <td width="50%"><img src="./assets/avance.svg" alt="AVANCE — AI-assisted job discovery and matching using Python, AI APIs and CustomTkinter. In development." width="100%"></td>
+    <td width="50%">
+      <a href="https://github.com/RolandCsubak/AVANCE">
+        <img src="./GitHub-Portfolio-v2.0/assets/avance.svg" width="100%" alt="AVANCE">
+      </a>
+    </td>
   </tr>
   <tr>
     <td width="50%"><img src="./assets/unraid.svg" alt="Unraid Infrastructure — self-hosted services and virtualisation using Unraid, Docker and networking. Personal lab." width="100%"></td>
